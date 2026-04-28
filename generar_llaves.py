@@ -45,7 +45,6 @@ def generar_llaves():
     while mcd(e, phi) != 1:
         e += 2
         
-    # calculamos el numero que revierte a e (para firmar)
     # este es el que mantendremos privado
     d = inverso_modular(e, phi)
 
