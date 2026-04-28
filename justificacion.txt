@@ -1,0 +1,18 @@
+8. Justificación de decisiones técnias obligatorias
+
+Para esta implementación se decidió utilizar el esquema RSA debido a que permite 
+observar de manera clara la relación entre la llave pública y la privada, 
+así como el proceso matemático detrás de la firma y verificación digital, 
+lo cual lo hace adecuado para fines educativos. En cuanto a la representación interna del mensaje, 
+este no se trabaja directamente como texto, sino que se transforma mediante una función hash (SHA-256) 
+en un número entero, lo que facilita su manejo dentro del modelo matemático del sistema. 
+Por esta misma razón, no se firma el mensaje original, sino su hash, ya que cualquier 
+modificación en el contenido genera un valor completamente distinto, 
+permitiendo detectar alteraciones. Al tratarse de una implementación educativa, 
+se realizaron simplificaciones como el uso de números primos pequeños y un 
+cálculo básico del inverso modular, lo que hace el sistema más comprensible 
+aunque menos seguro que en un entorno real. Finalmente, es importante reconocer 
+que esta implementación presenta limitaciones, como la baja seguridad debido al 
+tamaño de las llaves y el hecho de no incluir mecanismos avanzados utilizados 
+en sistemas reales, por lo que su propósito es únicamente didáctico y no debe 
+utilizarse en aplicaciones de seguridad reales.
